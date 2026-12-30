@@ -95,6 +95,7 @@
     "cmd/fitness-check-spotless",
     "cmd/fitness-check-swift-storybook-requirements",
     "cmd/fitness-check-swiftlint",
+    "cmd/fitness-check-tests-stay-on",
     "cmd/fitness-check-text-readability",
     "cmd/fitness-check-toggle-owned-variants",
     "cmd/fitness-check-vitest-coverage-exclude",
